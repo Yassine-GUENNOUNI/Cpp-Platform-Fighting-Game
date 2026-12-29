@@ -44,8 +44,10 @@ cmake --build build
 
 Run the generated `ProjetAPRO` executable; its location may vary depending on the CMake generator and platform. The image files included in this repository are required.
 
-## Academic context and attribution
+## Authors
 
-This is a cleaned snapshot of the original collaborative APRO coursework, whose team repository identified Cannizzaro and Guennouni Assimi. It is not presented as a solo project. The original source comments and assets are retained, including existing attribution notices. The original commit history is not included in this portfolio snapshot.
+Vincent Cannizzaro and Yassine Guennouni Assimi.
 
-The snapshot has been checked for file completeness and image-path consistency, but has not been rebuilt or runtime-tested in an environment with Imagine++.
+We developed this game as part of the C++ Advanced Programming (APRO) course at École des Ponts.
+
+This repository contains the final version of our coursework, which I am sharing as part of my academic portfolio.
