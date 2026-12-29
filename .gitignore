@@ -1,0 +1,21 @@
+# CMake build products
+build/
+cmake-build-*/
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+
+# IDE and local settings
+*.user
+.vscode/
+.idea/
+
+# OS-generated files
+.DS_Store
+Thumbs.db
+
+# Merge-tool artefacts
+*_BACKUP_*.h
+*_BASE_*.h
+*_LOCAL_*.h
+*_REMOTE_*.h
